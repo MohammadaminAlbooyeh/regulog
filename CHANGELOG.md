@@ -9,6 +9,9 @@ has been published to PyPI or crates.io yet.
 
 ## [Unreleased]
 
+### Fixed
+- Framework adapter result dicts preserve backend evidence extensions, including carveout decision IDs and fact provenance for released verdicts, without changing built-in verifier payloads (#59).
+
 ### Added
 - `regulog verify-record DIR [--json]` checks `*.json` files in name order, reports each result and the totals, and exits 1 if any record was tampered with (#128).
 - Proof records carry `record_sha256`, a SHA-256 over their canonical JSON, and `regulog verify-record FILE` (or `regulog_core.verify_record`) reports whether a stored record is `valid`, `tampered` (exit 1) or has no hash because it predates the field (#92).
